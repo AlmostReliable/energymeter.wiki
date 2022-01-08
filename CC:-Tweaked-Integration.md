@@ -1,5 +1,3 @@
-# CC: Tweaked Integration
-
 > Energy Meter features a CC: Tweaked integration since version 1.16-1.5.0. We expose several functions and events you can interact with.
 
 ## Interface
